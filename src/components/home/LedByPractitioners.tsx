@@ -70,7 +70,7 @@ export function LedByPractitioners() {
                   href="/about#leadership"
                   className="inline-flex items-center gap-2 rounded-xl bg-[#2F3F34] px-5 py-3 text-xs sm:text-sm font-semibold text-white shadow-sm transition-all hover:bg-[#233027] hover:shadow-md"
                 >
-                  <span>See more practitioners</span>
+                  <span>See more leaders</span>
                   <span className="text-sm leading-none">→</span>
                 </Link>
               </div>
